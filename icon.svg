@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="iconTitle">
+  <title id="iconTitle">MinaMix</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#080d1c"/>
+      <stop offset="1" stop-color="#141b3a"/>
+    </linearGradient>
+    <radialGradient id="glowCyan">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMagenta">
+      <stop offset="0" stop-color="#f472b6" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="centerTile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <radialGradient id="mineGlow">
+      <stop offset="0" stop-color="#a5f3fc" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#a5f3fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="110" cy="70" r="250" fill="url(#glowCyan)"/>
+  <circle cx="430" cy="450" r="270" fill="url(#glowMagenta)"/>
+
+  <g stroke="#94a3b8" stroke-opacity=".055" stroke-width="1">
+    <path d="M0 64h512M0 128h512M0 192h512M0 256h512M0 320h512M0 384h512M0 448h512"/>
+    <path d="M64 0v512M128 0v512M192 0v512M256 0v512M320 0v512M384 0v512M448 0v512"/>
+  </g>
+
+  <!-- Fila superior -->
+  <g>
+    <rect x="120" y="120" width="84" height="84" rx="18" fill="#f472b6" fill-opacity=".9"/>
+    <rect x="122.5" y="122.5" width="79" height="79" rx="15.5" fill="#101a33"/>
+    <rect x="128" y="128" width="68" height="68" rx="12" fill="#f472b6" fill-opacity=".08"/>
+    <circle cx="162" cy="162" r="4.5" fill="#f472b6" fill-opacity=".9"/>
+  </g>
+  <g>
+    <rect x="214" y="120" width="84" height="84" rx="18" fill="#fbbf24" fill-opacity=".9"/>
+    <rect x="216.5" y="122.5" width="79" height="79" rx="15.5" fill="#101a33"/>
+    <rect x="222" y="128" width="68" height="68" rx="12" fill="#fbbf24" fill-opacity=".08"/>
+    <circle cx="244" cy="150" r="4.5" fill="#fbbf24" fill-opacity=".9"/>
+    <circle cx="268" cy="174" r="4.5" fill="#fbbf24" fill-opacity=".9"/>
+  </g>
+  <g>
+    <rect x="308" y="120" width="84" height="84" rx="18" fill="#34d399" fill-opacity=".9"/>
+    <rect x="310.5" y="122.5" width="79" height="79" rx="15.5" fill="#101a33"/>
+    <rect x="316" y="128" width="68" height="68" rx="12" fill="#34d399" fill-opacity=".08"/>
+    <path d="M340 180v-36" stroke="#f8fafc" stroke-width="4" stroke-linecap="round"/>
+    <path d="M342 146h22l-4 7 4 7h-22z" fill="#f472b6"/>
+  </g>
+
+  <!-- Fila central -->
+  <g>
+    <rect x="120" y="214" width="84" height="84" rx="18" fill="#22d3ee" fill-opacity=".9"/>
+    <rect x="122.5" y="216.5" width="79" height="79" rx="15.5" fill="#101a33"/>
+    <rect x="128" y="222" width="68" height="68" rx="12" fill="#22d3ee" fill-opacity=".08"/>
+    <circle cx="150" cy="244" r="4.5" fill="#22d3ee" fill-opacity=".9"/>
+    <circle cx="174" cy="256" r="4.5" fill="#22d3ee" fill-opacity=".9"/>
+    <circle cx="150" cy="268" r="4.5" fill="#22d3ee" fill-opacity=".9"/>
+  </g>
+  <g>
+    <circle cx="256" cy="256" r="44" fill="url(#mineGlow)"/>
+    <rect x="214" y="214" width="84" height="84" rx="18" fill="#a5f3fc"/>
+    <rect x="216.5" y="216.5" width="79" height="79" rx="15.5" fill="url(#centerTile)"/>
+    <g stroke="#06101f" stroke-width="4" stroke-linecap="round">
+      <path d="M256 234v44M234 256h44M240.4 240.4l31.2 31.2M271.6 240.4l-31.2 31.2"/>
+    </g>
+    <circle cx="256" cy="256" r="15" fill="#06101f"/>
+    <circle cx="251" cy="251" r="4.5" fill="#e0f2fe" fill-opacity=".55"/>
+  </g>
+  <g>
+    <rect x="308" y="214" width="84" height="84" rx="18" fill="#a78bfa" fill-opacity=".9"/>
+    <rect x="310.5" y="216.5" width="79" height="79" rx="15.5" fill="#101a33"/>
+    <rect x="316" y="222" width="68" height="68" rx="12" fill="#a78bfa" fill-opacity=".08"/>
+    <circle cx="338" cy="244" r="4.5" fill="#a78bfa" fill-opacity=".9"/>
+    <circle cx="362" cy="268" r="4.5" fill="#a78bfa" fill-opacity=".9"/>
+  </g>
+
+  <!-- Fila inferior -->
+  <g>
+    <rect x="120" y="308" width="84" height="84" rx="18" fill="#2dd4bf" fill-opacity=".9"/>
+    <rect x="122.5" y="310.5" width="79" height="79" rx="15.5" fill="#101a33"/>
+    <rect x="128" y="316" width="68" height="68" rx="12" fill="#2dd4bf" fill-opacity=".08"/>
+    <circle cx="150" cy="338" r="4.5" fill="#2dd4bf" fill-opacity=".9"/>
+    <circle cx="174" cy="350" r="4.5" fill="#2dd4bf" fill-opacity=".9"/>
+    <circle cx="150" cy="362" r="4.5" fill="#2dd4bf" fill-opacity=".9"/>
+  </g>
+  <g>
+    <rect x="214" y="308" width="84" height="84" rx="18" fill="#e8b4a0" fill-opacity=".9"/>
+    <rect x="216.5" y="310.5" width="79" height="79" rx="15.5" fill="#101a33"/>
+    <rect x="222" y="316" width="68" height="68" rx="12" fill="#e8b4a0" fill-opacity=".08"/>
+    <circle cx="238" cy="332" r="4.5" fill="#e8b4a0" fill-opacity=".9"/>
+    <circle cx="262" cy="356" r="4.5" fill="#e8b4a0" fill-opacity=".9"/>
+    <circle cx="238" cy="368" r="4.5" fill="#e8b4a0" fill-opacity=".9"/>
+  </g>
+  <g>
+    <rect x="308" y="308" width="84" height="84" rx="18" fill="#f472b6" fill-opacity=".9"/>
+    <rect x="310.5" y="310.5" width="79" height="79" rx="15.5" fill="#101a33"/>
+    <rect x="316" y="316" width="68" height="68" rx="12" fill="#f472b6" fill-opacity=".08"/>
+    <circle cx="350" cy="350" r="4.5" fill="#f472b6" fill-opacity=".9"/>
+  </g>
+</svg>
